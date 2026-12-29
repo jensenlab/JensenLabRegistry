@@ -1,0 +1,4 @@
+name = "CHESSProtocols"
+uuid = "700b4ddf-ba2f-4463-b010-cbad5ce7d1b2"
+repo = "https://github.com/jensenlab/CHESS.git"
+subdir = "CHESSProtocols"
