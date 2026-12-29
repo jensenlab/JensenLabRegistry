@@ -1,0 +1,4 @@
+name = "PourfectoCore"
+uuid = "6035a71c-d403-45a7-b9a8-7e13ecdcd0af"
+repo = "https://github.com/jensenlab/CHESS.git"
+subdir = "PourfectoCore"
