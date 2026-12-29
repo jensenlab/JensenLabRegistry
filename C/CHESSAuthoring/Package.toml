@@ -1,0 +1,4 @@
+name = "CHESSAuthoring"
+uuid = "9d1c6d1e-6a0b-4a0e-9d57-2f1f4f6c8b21"
+repo = "https://github.com/jensenlab/CHESS.git"
+subdir = "CHESSAuthoring"
