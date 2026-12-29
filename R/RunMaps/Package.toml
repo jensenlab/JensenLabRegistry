@@ -1,0 +1,4 @@
+name = "RunMaps"
+uuid = "4727e467-4cb1-465a-9422-666f2dae70b6"
+repo = "https://github.com/jensenlab/CHESS.git"
+subdir = "RunMaps"
