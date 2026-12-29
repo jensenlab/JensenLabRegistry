@@ -1,0 +1,4 @@
+name = "CHESSParsers"
+uuid = "c41996af-383d-4049-9b52-09a73c86e265"
+repo = "https://github.com/jensenlab/CHESS.git"
+subdir = "CHESSParsers"
