@@ -1,0 +1,4 @@
+name = "CHESSRendering"
+uuid = "20bf2cea-ffa4-4b33-86bd-147c747af559"
+repo = "https://github.com/jensenlab/CHESS.git"
+subdir = "CHESSRendering"
