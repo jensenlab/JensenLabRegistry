@@ -7,6 +7,7 @@ description = "The Jensen Lab Julia Registry"
 05176080-c56e-465b-921b-14207d558f03 = { name = "CHESSProcessing", path = "C/CHESSProcessing" }
 20bf2cea-ffa4-4b33-86bd-147c747af559 = { name = "CHESSRendering", path = "C/CHESSRendering" }
 40aca73e-78db-4064-9398-4788728e7bb7 = { name = "JLIMS", path = "J/JLIMS" }
+44497c92-0845-409b-9b62-34fb46bf74ab = { name = "PourfectoLibrary", path = "P/PourfectoLibrary" }
 4727e467-4cb1-465a-9422-666f2dae70b6 = { name = "RunMaps", path = "R/RunMaps" }
 51347251-55e0-4e7d-9685-600600911616 = { name = "CHESSLibrary", path = "C/CHESSLibrary" }
 52f550af-10d2-4094-8a84-3f014d56cfcb = { name = "PlateArrays", path = "P/PlateArrays" }
