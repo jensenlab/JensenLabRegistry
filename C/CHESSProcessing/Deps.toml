@@ -1,0 +1,8 @@
+[0]
+CHESSExperiments = "9a6e6b5e-3b8b-4f1a-9c1a-7a6a2c1d4e2f"
+CHESSParsers = "c41996af-383d-4049-9b52-09a73c86e265"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+PlateMaps = "959c7cfa-264f-46b3-a453-ad157d8748d9"
+RunMaps = "4727e467-4cb1-465a-9422-666f2dae70b6"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
