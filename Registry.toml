@@ -13,4 +13,5 @@ description = "The Jensen Lab Julia Registry"
 82aece00-2e0a-4aa7-b3de-eea0746b1d2e = { name = "Pourfecto", path = "P/Pourfecto" }
 959c7cfa-264f-46b3-a453-ad157d8748d9 = { name = "PlateMaps", path = "P/PlateMaps" }
 9a6e6b5e-3b8b-4f1a-9c1a-7a6a2c1d4e2f = { name = "CHESSExperiments", path = "C/CHESSExperiments" }
+a378c3a1-3085-4ba8-9ece-5d836f51da24 = { name = "CHESSDatabase", path = "C/CHESSDatabase" }
 c41996af-383d-4049-9b52-09a73c86e265 = { name = "CHESSParsers", path = "C/CHESSParsers" }

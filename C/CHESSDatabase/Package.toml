@@ -1,0 +1,4 @@
+name = "CHESSDatabase"
+uuid = "a378c3a1-3085-4ba8-9ece-5d836f51da24"
+repo = "https://github.com/jensenlab/CHESS.git"
+subdir = "CHESSDatabase"
